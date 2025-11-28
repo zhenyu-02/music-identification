@@ -1,0 +1,10 @@
+coverhunter
+coversongs
+Data
+archive.zip
+report.tex
+plan.md
+covers80.tgz
+*.wav
+*.pkl
+results/audio_samples/
